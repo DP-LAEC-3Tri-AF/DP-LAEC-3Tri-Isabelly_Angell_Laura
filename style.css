@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #202020;
+    padding: 18px 0;
+    color: white;
+}
+
+.cabecalho-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #e05252;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    color: #eee;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #e05252;
+}
+
+.controles {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-controle {
+    background-color: #383838;
+    color: white;
+    border: none;
+    padding: 8px 11px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-controle:hover {
+    background-color: #555;
+}
+
+/* Início */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e0e0e0;
+}
+
+.btn-primario {
+    display: inline-block;
+    background-color: #c94343;
+    color: white;
+    padding: 10px 24px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn-primario:hover {
+    background-color: #a83232;
+}
+
+/* Seções do site */
+.secao {
+    padding: 55px 0;
+}
+
+.secao-alternada {
+    background-color: #e9e9e9;
+}
+
+.titulo-secao {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #292929;
+}
+
+/* Gêneros */
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 22px;
+    border-left: 4px solid #c94343;
+    border-radius: 3px;
+}
+
+.card h3 {
+    color: #bd3c3c;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Galeria */
+.carrossel {
+    max-width: 750px;
+    margin: auto;
+    background-color: white;
+    padding: 12px;
+    border-radius: 4px;
+}
+
+.slide {
+    display: none;
+    text-align: center;
+}
+
+.slide.ativo {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.slide figcaption {
+    padding: 12px;
+    font-size: 14px;
+    color: #555;
+}
+
+.carrossel-controles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 10px;
+}
+
+.btn-carrossel {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn-carrossel:hover {
+    background-color: #c94343;
+}
+
+.indicador {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Vídeos */
+.grade-videos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.video-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    margin-bottom: 12px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-card h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.video-card p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.link-video {
+    color: #bd3c3c;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.link-video:hover {
+    text-decoration: underline;
+}
+
+/* Sobre o trabalho */
+.sobre-conteudo {
+    max-width: 800px;
+    text-align: center;
+}
+
+.sobre-conteudo p {
+    color: #444;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #202020;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* Modo escuro */
+body.modo-escuro {
+    background-color: #171717;
+    color: #eee;
+}
+
+body.modo-escuro .secao-alternada {
+    background-color: #222;
+}
+
+body.modo-escuro .titulo-secao {
+    color: #eee;
+}
+
+body.modo-escuro .card,
+body.modo-escuro .video-card,
+body.modo-escuro .carrossel {
+    background-color: #292929;
+    color: #eee;
+}
+
+body.modo-escuro .card p,
+body.modo-escuro .video-card p,
+body.modo-escuro .slide figcaption,
+body.modo-escuro .sobre-conteudo p {
+    color: #ccc;
+}
+
+body.modo-escuro .video-card h3 {
+    color: white;
+}
+
+body.modo-escuro .indicador {
+    color: white;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 768px) {
+
+    .cabecalho-conteudo {
+        flex-direction: column;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .grade-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .grade-videos {
+        grid-template-columns: 1fr;
+    }
+
+    .slide img {
+        height: 250px;
+    }
+
+    .titulo-secao {
+        font-size: 25px;
+    }
+}
