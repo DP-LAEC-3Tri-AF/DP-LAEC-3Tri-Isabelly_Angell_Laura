@@ -1,4 +1,3 @@
-
 const html = document.documentElement;
 const btnTema = document.getElementById('btn-tema');
 
