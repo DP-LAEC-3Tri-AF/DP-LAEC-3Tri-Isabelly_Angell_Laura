@@ -21,7 +21,6 @@ body {
     margin: auto;
 }
 
-/* Cabeçalho */
 .cabecalho {
     background-color: #202020;
     padding: 18px 0;
@@ -77,7 +76,6 @@ body {
     background-color: #555;
 }
 
-/* Início */
 .hero {
     background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
     url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80");
@@ -114,7 +112,6 @@ body {
     background-color: #a83232;
 }
 
-/* Seções do site */
 .secao {
     padding: 55px 0;
 }
@@ -131,7 +128,6 @@ body {
     color: #292929;
 }
 
-/* Gêneros */
 .grade-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -155,7 +151,6 @@ body {
     color: #555;
 }
 
-/* Galeria */
 .carrossel {
     max-width: 750px;
     margin: auto;
@@ -212,7 +207,6 @@ body {
     color: #333;
 }
 
-/* Vídeos */
 .grade-videos {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -261,7 +255,6 @@ body {
     text-decoration: underline;
 }
 
-/* Sobre o trabalho */
 .sobre-conteudo {
     max-width: 800px;
     text-align: center;
@@ -271,7 +264,6 @@ body {
     color: #444;
 }
 
-/* Rodapé */
 .rodape {
     background-color: #202020;
     color: #ccc;
@@ -280,7 +272,6 @@ body {
     font-size: 13px;
 }
 
-/* Modo escuro */
 body.modo-escuro {
     background-color: #171717;
     color: #eee;
@@ -316,7 +307,6 @@ body.modo-escuro .indicador {
     color: white;
 }
 
-/* Ajustes para telas menores */
 @media (max-width: 768px) {
 
     .cabecalho-conteudo {
